@@ -4,8 +4,9 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 # ── Symbols ───────────────────────────────────────────────────────────────────
 SYMBOLS = [
     "AAPL", "NVDA", "GOOGL", "AMZN", "META", "TSLA",
-    "BTC-USD", "ETH-USD", "CRWD", "EOG", "MDB", "AMD",
-    "INTC", "ASML", "DDOG", "HOOD", "ARM",
+    "BTC-USD", "ETH-USD", "COP", "CRWD", "MDB", "PANW",
+    "EOG", "AMD", "ASML", "GTLB", "HOOD", "INTC",
+    "PYPL",
 ]
 
 # ── Strategy parameters ───────────────────────────────────────────────────────
